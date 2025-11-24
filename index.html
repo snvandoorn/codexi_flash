@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Codexi Flash PWA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="logo">⚡</span>
+      <div>
+        <p class="eyebrow">PWA Flashcards</p>
+        <h1>Codexi Language Trainer</h1>
+      </div>
+    </div>
+    <div class="user-switcher">
+      <label for="userSelect">Learner</label>
+      <select id="userSelect"></select>
+      <button id="addUserBtn" class="ghost">Add learner</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="toast" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
